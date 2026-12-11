@@ -1,0 +1,5 @@
+website_id;website_name;domain;region;currency;status;created_at
+1;Northstar Online;www.northstar.example;United States;USD;Active;2023-01-01 09:00:00
+2;Urban Market;www.urbanmarket.example;United States;USD;Active;2023-03-15 10:00:00
+3;Tech Avenue;www.techavenue.example;United States;USD;Active;2023-06-01 11:00:00
+4;Home and Living;www.homeandliving.example;United States;USD;Active;2023-09-01 12:00:00

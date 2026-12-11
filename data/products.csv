@@ -1,0 +1,31 @@
+product_id;product_name;category;subcategory;brand;unit_cost;selling_price;weight_kg;stock_quantity;product_status;created_at;updated_at
+2001;KitchenAid Kitchenware Model 2001;Home;Kitchenware;KitchenAid;278.57;421.63;4.53;311;Discontinued;2024-08-18 00:00:00;2024-10-13 00:00:00
+2002;Garmin Smart Watches Model 2002;Electronics;Smart Watches;Garmin;686.67;848.82;3.2;118;Active;2024-02-20 00:00:00;2024-05-27 00:00:00
+2003;Sony Headphones Model 2003;Electronics;Headphones;Sony;196.90;256.81;0.14;240;Active;2024-02-08 00:00:00;2024-02-28 00:00:00
+2004;Levis Jeans Model 2004;Fashion;Jeans;Levis;356.60;477.45;12.91;46;Active;2024-05-24 00:00:00;2024-08-21 00:00:00
+2005;Reebok Fitness Model 2005;Sports;Fitness;Reebok;324.82;543.99;1.81;125;Active;2024-04-11 00:00:00;2024-06-04 00:00:00
+2006;Reebok Fitness Model 2006;Sports;Fitness;Reebok;326.10;419.15;11.91;314;Active;2024-01-31 00:00:00;2024-02-21 00:00:00
+2007;KitchenAid Kitchenware Model 2007;Home;Kitchenware;KitchenAid;1106.22;1618.94;4.63;216;Active;2024-08-27 00:00:00;2024-11-23 00:00:00
+2008;Eastpak Bags Model 2008;Fashion;Bags;Eastpak;652.58;954.50;11.04;319;Active;2024-01-21 00:00:00;2024-03-16 00:00:00
+2009;Sony Headphones Model 2009;Electronics;Headphones;Sony;282.42;453.17;14.27;401;Active;2024-10-21 00:00:00;2025-01-04 00:00:00
+2010;Garmin Smart Watches Model 2010;Electronics;Smart Watches;Garmin;695.73;1153.43;7.83;236;Active;2024-03-30 00:00:00;2024-05-29 00:00:00
+2011;Dell Laptops Model 2011;Electronics;Laptops;Dell;1196.37;1748.53;7.1;219;Active;2024-09-08 00:00:00;2024-09-19 00:00:00
+2012;IKEA Furniture Model 2012;Home;Furniture;IKEA;134.47;174.34;7.48;349;Active;2024-07-29 00:00:00;2024-10-25 00:00:00
+2013;Penguin Fiction Model 2013;Books;Fiction;Penguin;914.99;1118.13;3.86;69;Discontinued;2024-02-15 00:00:00;2024-03-26 00:00:00
+2014;Adidas Shoes Model 2014;Fashion;Shoes;Adidas;1039.24;1761.47;13.05;246;Active;2024-01-01 00:00:00;2024-03-25 00:00:00
+2015;Logitech Accessories Model 2015;Electronics;Accessories;Logitech;626.94;986.54;6.69;36;Active;2024-09-12 00:00:00;2024-12-01 00:00:00
+2016;Eastpak Bags Model 2016;Fashion;Bags;Eastpak;165.91;227.76;0.53;332;Active;2024-09-05 00:00:00;2024-09-20 00:00:00
+2017;Logitech Accessories Model 2017;Electronics;Accessories;Logitech;854.64;1184.92;6.18;125;Discontinued;2024-01-08 00:00:00;2024-03-18 00:00:00
+2018;Reebok Fitness Model 2018;Sports;Fitness;Reebok;145.02;256.43;14.0;159;Active;2024-03-19 00:00:00;2024-05-21 00:00:00
+2019;Garmin Smart Watches Model 2019;Electronics;Smart Watches;Garmin;504.43;751.35;6.91;84;Active;2024-08-29 00:00:00;2024-09-29 00:00:00
+2020;Reebok Fitness Model 2020;Sports;Fitness;Reebok;723.26;1191.77;4.22;414;Active;2024-03-10 00:00:00;2024-03-18 00:00:00
+2021;Nike T-Shirts Model 2021;Fashion;T-Shirts;Nike;1121.76;1687.85;10.92;438;Active;2024-01-02 00:00:00;2024-02-07 00:00:00
+2022;IKEA Furniture Model 2022;Home;Furniture;IKEA;592.67;764.04;5.24;292;Active;2024-10-02 00:00:00;2024-12-02 00:00:00
+2023;Adidas Shoes Model 2023;Fashion;Shoes;Adidas;551.86;768.78;3.66;206;Active;2024-04-06 00:00:00;2024-07-04 00:00:00
+2024;Pearson Programming Model 2024;Books;Programming;Pearson;498.82;693.81;13.71;205;Active;2024-08-30 00:00:00;2024-11-28 00:00:00
+2025;IKEA Furniture Model 2025;Home;Furniture;IKEA;952.95;1516.34;14.48;74;Active;2024-03-18 00:00:00;2024-05-20 00:00:00
+2026;KitchenAid Kitchenware Model 2026;Home;Kitchenware;KitchenAid;405.07;510.48;7.94;243;Active;2024-08-13 00:00:00;2024-08-25 00:00:00
+2027;Dell Laptops Model 2027;Electronics;Laptops;Dell;497.87;793.04;7.1;145;Active;2024-03-20 00:00:00;2024-03-29 00:00:00
+2028;Philips Lighting Model 2028;Home;Lighting;Philips;483.01;602.89;12.9;204;Discontinued;2024-06-17 00:00:00;2024-09-11 00:00:00
+2029;IKEA Furniture Model 2029;Home;Furniture;IKEA;865.27;1432.58;9.3;130;Active;2024-10-04 00:00:00;2024-10-08 00:00:00
+2030;Reebok Fitness Model 2030;Sports;Fitness;Reebok;351.98;470.42;14.68;399;Active;2024-02-16 00:00:00;2024-04-11 00:00:00

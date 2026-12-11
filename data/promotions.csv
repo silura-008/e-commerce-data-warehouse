@@ -1,0 +1,7 @@
+promotion_id;promotion_name;coupon_code;discount_type;discount_value;start_date;end_date;campaign_status
+1;New Year Sale;SALE001;PERCENTAGE;15;2025-01-13;2025-02-11;Active
+2;Winter Clearance;SALE002;FIXED;5;2025-01-04;2025-01-20;Active
+3;Weekend Special;SALE003;FIXED;30;2025-02-07;2025-03-05;Active
+4;Customer Appreciation;SALE004;FIXED;50;2025-01-19;2025-02-10;Active
+5;Spring Sale;SALE005;PERCENTAGE;5;2025-01-24;2025-02-13;Active
+6;Member Rewards;SALE006;PERCENTAGE;20;2025-02-18;2025-03-24;Active

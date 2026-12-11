@@ -1,0 +1,81 @@
+customer_id;first_name;last_name;email;phone;city;country_code;gender;date_of_birth;registration_date;account_status;created_at;updated_at
+1001;Michael;Smith;michael.smith.1001@example.com;202-555-2679;Seattle;US;Male;1996-06-27;2023-10-09;Active;2023-10-09 11:14:00;2023-11-13 11:14:00
+1002;James;Johnson;james.johnson.1002@example.com;202-555-1434;Dallas;US;Male;2002-02-13;2023-08-12;Active;2023-08-12 11:32:00;2024-01-13 11:32:00
+1003;Emma;Davis;emma.davis.1003@example.com;202-555-1106;Chicago;US;Female;1985-04-06;2023-08-14;Active;2023-08-14 15:37:00;2023-10-24 15:37:00
+1004;Joseph;Jackson;joseph.jackson.1004@example.com;202-555-2584;Philadelphia;US;Female;1997-01-30;2023-12-11;Active;2023-12-11 09:05:00;2024-03-17 09:05:00
+1005;John;Moore;john.moore.1005@example.com;202-555-2291;Dallas;US;Female;1998-03-14;2024-04-15;Active;2024-04-15 16:07:00;2024-07-20 16:07:00
+1006;Sarah;Taylor;sarah.taylor.1006@example.com;202-555-4733;Phoenix;US;Male;1980-06-11;2023-07-16;Active;2023-07-16 09:02:00;2024-01-01 09:02:00
+1007;Jessica;Jones;jessica.jones.1007@example.com;202-555-3664;Philadelphia;US;Female;1979-05-26;2024-04-09;Active;2024-04-09 18:53:00;2024-07-11 18:53:00
+1008;Robert;Taylor;robert.taylor.1008@example.com;202-555-3677;San Diego;US;Female;1982-02-09;2024-10-12;Inactive;2024-10-12 10:34:00;2024-12-13 10:34:00
+1009;Emma;Brown;emma.brown.1009@example.com;202-555-4752;New York;US;Female;1987-12-30;2024-12-02;Active;2024-12-02 13:53:00;2024-12-16 13:53:00
+1010;Joseph;Thompson;joseph.thompson.1010@example.com;202-555-9179;San Antonio;US;Female;1976-05-29;2024-08-03;Active;2024-08-03 13:13:00;2025-01-17 13:13:00
+1011;Daniel;Moore;daniel.moore.1011@example.com;202-555-8019;San Jose;US;Female;1986-03-28;2024-07-28;Active;2024-07-28 16:16:00;2024-12-24 16:16:00
+1012;William;Anderson;william.anderson.1012@example.com;202-555-2796;Chicago;US;Male;2000-07-11;2024-05-20;Active;2024-05-20 09:48:00;2024-06-01 09:48:00
+1013;Robert;Davis;robert.davis.1013@example.com;202-555-5119;Dallas;US;Male;2000-07-07;2024-01-26;Active;2024-01-26 17:29:00;2024-06-09 17:29:00
+1014;Emma;Jackson;emma.jackson.1014@example.com;202-555-5808;San Antonio;US;Male;1990-05-09;2023-10-01;Active;2023-10-01 18:21:00;2023-10-29 18:21:00
+1015;Matthew;Anderson;matthew.anderson.1015@example.com;202-555-5889;Seattle;US;Male;1976-11-09;2023-07-02;Active;2023-07-02 16:58:00;2023-07-29 16:58:00
+1016;David;Anderson;david.anderson.1016@example.com;202-555-9005;New York;US;Male;1986-04-14;2024-06-27;Active;2024-06-27 08:38:00;2024-09-17 08:38:00
+1017;Andrew;Brown;andrew.brown.1017@example.com;202-555-2290;Los Angeles;US;Female;1973-02-07;2023-03-01;Inactive;2023-03-01 11:56:00;2023-07-24 11:56:00
+1018;Emma;Jackson;emma.jackson.1018@example.com;202-555-3705;Phoenix;US;Female;1979-07-03;2023-05-09;Inactive;2023-05-09 10:42:00;2023-09-07 10:42:00
+1019;Joseph;Moore;joseph.moore.1019@example.com;202-555-7118;San Diego;US;Female;1975-06-06;2023-11-16;Active;2023-11-16 14:42:00;2024-04-30 14:42:00
+1020;Robert;Miller;robert.miller.1020@example.com;202-555-4608;New York;US;Male;2001-10-02;2023-01-22;Active;2023-01-22 17:35:00;2023-03-21 17:35:00
+1021;Daniel;Johnson;daniel.johnson.1021@example.com;202-555-4899;Phoenix;US;Female;1979-08-12;2023-02-02;Active;2023-02-02 13:04:00;2023-06-13 13:04:00
+1022;Grace;Taylor;grace.taylor.1022@example.com;202-555-7669;Houston;US;Male;1974-05-08;2024-04-29;Active;2024-04-29 11:50:00;2024-08-28 11:50:00
+1023;Sarah;Davis;sarah.davis.1023@example.com;202-555-2612;New York;US;Female;2002-09-01;2024-02-25;Active;2024-02-25 15:55:00;2024-03-09 15:55:00
+1024;Michael;Brown;michael.brown.1024@example.com;202-555-3296;San Antonio;US;Male;1982-06-30;2023-07-16;Active;2023-07-16 11:34:00;2023-11-07 11:34:00
+1025;Robert;Wilson;robert.wilson.1025@example.com;202-555-9856;New York;US;Male;2003-10-21;2024-07-17;Active;2024-07-17 09:03:00;2024-12-30 09:03:00
+1026;David;Davis;david.davis.1026@example.com;202-555-1960;Chicago;US;Female;1970-02-05;2024-05-12;Inactive;2024-05-12 15:13:00;2024-08-22 15:13:00
+1027;Matthew;Thompson;matthew.thompson.1027@example.com;202-555-8973;Chicago;US;Male;1983-04-24;2024-04-10;Active;2024-04-10 12:27:00;2024-10-05 12:27:00
+1028;John;Taylor;john.taylor.1028@example.com;202-555-1936;New York;US;Female;1992-07-22;2024-07-09;Inactive;2024-07-09 08:47:00;2024-09-27 08:47:00
+1029;Olivia;Williams;olivia.williams.1029@example.com;202-555-2122;San Jose;US;Male;2000-04-15;2023-02-28;Active;2023-02-28 16:05:00;2023-04-16 16:05:00
+1030;Jessica;Johnson;jessica.johnson.1030@example.com;202-555-1651;San Jose;US;Male;1988-10-21;2024-08-06;Active;2024-08-06 11:37:00;2025-01-05 11:37:00
+1031;Grace;Anderson;grace.anderson.1031@example.com;202-555-6147;Houston;US;Female;1987-10-03;2023-11-20;Active;2023-11-20 12:13:00;2024-05-09 12:13:00
+1032;Andrew;Wilson;andrew.wilson.1032@example.com;202-555-2638;Los Angeles;US;Male;1992-09-10;2023-11-20;Active;2023-11-20 09:00:00;2024-03-16 09:00:00
+1033;Sarah;Thompson;sarah.thompson.1033@example.com;202-555-3584;San Diego;US;Female;1997-06-09;2023-03-12;Inactive;2023-03-12 11:23:00;2023-05-23 11:23:00
+1034;Olivia;Smith;olivia.smith.1034@example.com;202-555-2697;Chicago;US;Female;1975-03-07;2024-11-14;Active;2024-11-14 16:19:00;2025-05-02 16:19:00
+1035;Emma;Williams;emma.williams.1035@example.com;202-555-6617;Houston;US;Female;1992-09-02;2023-10-06;Active;2023-10-06 12:38:00;2023-11-28 12:38:00
+1036;John;Johnson;john.johnson.1036@example.com;202-555-1722;New York;US;Female;1975-11-14;2024-10-11;Active;2024-10-11 14:53:00;2024-12-20 14:53:00
+1037;Matthew;Williams;matthew.williams.1037@example.com;202-555-1158;Los Angeles;US;Male;2000-12-30;2024-03-28;Inactive;2024-03-28 16:45:00;2024-07-15 16:45:00
+1038;Emma;Smith;emma.smith.1038@example.com;202-555-8041;Chicago;US;Male;1983-10-30;2024-01-14;Active;2024-01-14 17:35:00;2024-02-20 17:35:00
+1039;John;Thompson;john.thompson.1039@example.com;202-555-2684;Philadelphia;US;Female;1997-11-03;2024-01-02;Active;2024-01-02 11:43:00;2024-03-05 11:43:00
+1040;Daniel;Martin;daniel.martin.1040@example.com;202-555-1406;Chicago;US;Female;1988-06-20;2023-06-16;Active;2023-06-16 10:56:00;2023-09-29 10:56:00
+1041;Daniel;Jones;daniel.jones.1041@example.com;202-555-8711;Houston;US;Male;1990-08-25;2023-06-13;Active;2023-06-13 09:24:00;2023-06-22 09:24:00
+1042;Daniel;Brown;daniel.brown.1042@example.com;202-555-6378;Phoenix;US;Male;1982-07-10;2023-01-25;Active;2023-01-25 18:12:00;2023-05-07 18:12:00
+1043;Olivia;Davis;olivia.davis.1043@example.com;202-555-2889;Phoenix;US;Male;1996-01-17;2024-11-26;Inactive;2024-11-26 16:21:00;2024-12-03 16:21:00
+1044;Matthew;Smith;matthew.smith.1044@example.com;202-555-6139;San Antonio;US;Male;1987-04-13;2023-04-22;Active;2023-04-22 17:27:00;2023-07-19 17:27:00
+1045;Joseph;Jones;joseph.jones.1045@example.com;202-555-9821;Seattle;US;Male;1986-05-04;2023-02-15;Active;2023-02-15 14:00:00;2023-06-28 14:00:00
+1046;Emily;Taylor;emily.taylor.1046@example.com;202-555-5920;Dallas;US;Female;1999-12-01;2023-11-18;Active;2023-11-18 18:54:00;2023-12-19 18:54:00
+1047;Jessica;Moore;jessica.moore.1047@example.com;202-555-7888;Seattle;US;Female;2000-05-20;2023-10-30;Active;2023-10-30 16:08:00;2023-12-18 16:08:00
+1048;David;Taylor;david.taylor.1048@example.com;202-555-1006;Phoenix;US;Female;1979-06-06;2024-08-05;Active;2024-08-05 12:25:00;2024-12-23 12:25:00
+1049;Grace;Taylor;grace.taylor.1049@example.com;202-555-8244;Seattle;US;Male;1992-12-06;2024-11-01;Active;2024-11-01 13:29:00;2025-02-22 13:29:00
+1050;David;Thomas;david.thomas.1050@example.com;202-555-6491;Los Angeles;US;Male;2000-03-07;2023-03-28;Active;2023-03-28 12:32:00;2023-09-13 12:32:00
+1051;Joseph;Williams;joseph.williams.1051@example.com;202-555-2193;San Diego;US;Female;1998-04-02;2023-01-26;Active;2023-01-26 08:15:00;2023-05-27 08:15:00
+1052;Jessica;Wilson;jessica.wilson.1052@example.com;202-555-1090;Los Angeles;US;Female;1979-10-26;2024-02-14;Active;2024-02-14 11:09:00;2024-07-30 11:09:00
+1053;Olivia;Wilson;olivia.wilson.1053@example.com;202-555-8478;Chicago;US;Female;1999-12-12;2023-02-21;Active;2023-02-21 16:15:00;2023-03-24 16:15:00
+1054;Emma;Taylor;emma.taylor.1054@example.com;202-555-7991;Dallas;US;Female;1977-02-20;2023-11-21;Active;2023-11-21 15:39:00;2024-03-29 15:39:00
+1055;Sophia;Wilson;sophia.wilson.1055@example.com;202-555-5543;Dallas;US;Female;1998-02-11;2023-09-23;Active;2023-09-23 11:53:00;2024-03-04 11:53:00
+1056;Amanda;Johnson;amanda.johnson.1056@example.com;202-555-6238;Dallas;US;Male;1976-03-17;2023-10-20;Active;2023-10-20 11:17:00;2024-01-13 11:17:00
+1057;Jessica;Moore;jessica.moore.1057@example.com;202-555-7678;Philadelphia;US;Female;1988-08-26;2023-06-06;Active;2023-06-06 11:04:00;2023-09-20 11:04:00
+1058;Ashley;Davis;ashley.davis.1058@example.com;202-555-7232;San Diego;US;Male;1985-10-12;2024-08-21;Active;2024-08-21 08:54:00;2025-01-15 08:54:00
+1059;Jessica;Martin;jessica.martin.1059@example.com;202-555-4613;San Diego;US;Male;1982-03-30;2024-03-05;Active;2024-03-05 16:47:00;2024-07-22 16:47:00
+1060;James;Davis;james.davis.1060@example.com;202-555-3704;San Diego;US;Male;1997-11-30;2023-12-11;Active;2023-12-11 18:43:00;2024-03-23 18:43:00
+1061;Jessica;Taylor;jessica.taylor.1061@example.com;202-555-8022;Chicago;US;Female;1978-02-25;2024-07-31;Active;2024-07-31 18:01:00;2024-08-21 18:01:00
+1062;Jessica;Miller;jessica.miller.1062@example.com;202-555-7211;Phoenix;US;Female;1981-04-26;2023-08-05;Active;2023-08-05 15:20:00;2023-10-30 15:20:00
+1063;Sophia;Smith;sophia.smith.1063@example.com;202-555-2124;Seattle;US;Male;2003-11-01;2024-07-06;Active;2024-07-06 08:22:00;2024-09-01 08:22:00
+1064;Daniel;Brown;daniel.brown.1064@example.com;202-555-3068;San Diego;US;Male;1995-04-20;2023-01-21;Inactive;2023-01-21 17:09:00;2023-03-23 17:09:00
+1065;Amanda;Moore;amanda.moore.1065@example.com;202-555-2876;Chicago;US;Female;1974-11-07;2023-09-20;Active;2023-09-20 13:10:00;2024-02-22 13:10:00
+1066;Andrew;Taylor;andrew.taylor.1066@example.com;202-555-2245;San Jose;US;Male;1974-07-28;2024-11-24;Active;2024-11-24 14:25:00;2025-01-13 14:25:00
+1067;Andrew;Martin;andrew.martin.1067@example.com;202-555-1672;Philadelphia;US;Female;1999-09-04;2024-12-01;Active;2024-12-01 17:51:00;2024-12-31 17:51:00
+1068;Olivia;Thomas;olivia.thomas.1068@example.com;202-555-9031;Los Angeles;US;Female;1986-04-01;2023-12-16;Active;2023-12-16 08:54:00;2024-04-01 08:54:00
+1069;Amanda;Moore;amanda.moore.1069@example.com;202-555-5425;San Jose;US;Female;1990-11-08;2023-06-06;Active;2023-06-06 14:11:00;2023-10-17 14:11:00
+1070;Grace;Jones;grace.jones.1070@example.com;202-555-5569;San Diego;US;Male;2003-08-31;2023-11-27;Active;2023-11-27 11:53:00;2023-12-19 11:53:00
+1071;Elizabeth;Thomas;elizabeth.thomas.1071@example.com;202-555-6325;Chicago;US;Female;1979-07-08;2024-01-24;Active;2024-01-24 13:01:00;2024-05-29 13:01:00
+1072;Matthew;Miller;matthew.miller.1072@example.com;202-555-1166;Dallas;US;Male;1973-11-03;2023-10-14;Active;2023-10-14 17:44:00;2023-12-23 17:44:00
+1073;Ashley;Wilson;ashley.wilson.1073@example.com;202-555-9041;San Diego;US;Male;1974-03-05;2024-07-22;Active;2024-07-22 11:44:00;2024-11-20 11:44:00
+1074;Jessica;Moore;jessica.moore.1074@example.com;202-555-7046;San Diego;US;Female;1989-02-01;2023-09-07;Inactive;2023-09-07 12:42:00;2024-02-02 12:42:00
+1075;Emma;Miller;emma.miller.1075@example.com;202-555-5118;Houston;US;Male;2002-05-10;2023-12-27;Active;2023-12-27 15:17:00;2024-03-14 15:17:00
+1076;Michael;Moore;michael.moore.1076@example.com;202-555-8933;Phoenix;US;Female;1974-07-06;2024-07-02;Active;2024-07-02 10:12:00;2024-08-26 10:12:00
+1077;Andrew;Brown;andrew.brown.1077@example.com;202-555-9751;Chicago;US;Female;1972-01-16;2024-01-05;Inactive;2024-01-05 10:19:00;2024-01-08 10:19:00
+1078;Emma;Jones;emma.jones.1078@example.com;202-555-2680;New York;US;Female;1991-01-21;2024-12-15;Active;2024-12-15 10:40:00;2025-04-19 10:40:00
+1079;Emily;Williams;emily.williams.1079@example.com;202-555-2869;Los Angeles;US;Female;1992-01-22;2023-02-22;Active;2023-02-22 12:55:00;2023-06-24 12:55:00
+1080;John;Williams;john.williams.1080@example.com;202-555-5066;Los Angeles;US;Female;1997-03-13;2023-06-02;Active;2023-06-02 17:19:00;2023-06-23 17:19:00
